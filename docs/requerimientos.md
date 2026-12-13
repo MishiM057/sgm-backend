@@ -1,7 +1,14 @@
 # Requerimientos y trazabilidad
 
-El detalle completo está en la [SRS (T02.01)](SRS_T02_01.pdf). Esta tabla indica dónde se implementa y
-se prueba cada requerimiento. Todas las rutas empiezan con `/api`.
+El detalle completo corresponde a la SRS (T02.01), cuyo PDF está pendiente de incorporarse al
+repositorio. Esta tabla recoge el plan de implementación y pruebas del grupo. Todas las rutas
+empiezan con `/api`.
+
+Estado tras integrar el paso 2: están disponibles Configuración (RF-01, RF-02 y RF-03), la
+bitácora, el control de acceso y el respaldo diario de la base. Los módulos restantes y sus
+archivos de prueba son previstos; aún no forman parte de esta versión. Los resultados de este
+paso están en [la verificación de Alexander](paso_2_alexander.md). La correspondencia completa
+con la SRS y la SDD queda pendiente de revisar cuando se incorporen los documentos originales.
 
 ## Funcionales
 
