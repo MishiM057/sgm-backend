@@ -21,6 +21,18 @@ class Promocion:
     id_promocion: int | None = None
 
     def descuento(self, cantidad: Decimal, precio: Decimal) -> Decimal:
+        """Calcula el descuento de la promoción para una línea de venta.
+
+        >>> from decimal import Decimal
+        >>> tres_por_dos = Promocion("3x2", "CANTIDAD", "2026-01-01", "2026-12-31", lleva=3, paga=2)
+        >>> tres_por_dos.descuento(Decimal("7"), Decimal("2.00"))
+        Decimal('4.00')
+        >>> tres_por_dos.descuento(Decimal("2"), Decimal("2.00"))
+        Decimal('0.00')
+        >>> diez = Promocion("10 %", "PORCENTAJE", "2026-01-01", "2026-12-31", porcentaje=Decimal("10"))
+        >>> diez.descuento(Decimal("3"), Decimal("1.15"))
+        Decimal('0.35')
+        """
         if self.tipo == "PORCENTAJE":
             return redondear(cantidad * precio * self.porcentaje / 100)
         grupos = int(cantidad) // self.lleva
